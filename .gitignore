@@ -1,0 +1,36 @@
+# зависимости
+node_modules
+
+# сборка
+dist
+build
+
+# логи
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# локальные env-файлы
+.env
+.env.local
+.env.*.local
+
+# кэш
+.cache
+.vite
+.next
+out
+
+# IDE/редактор
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ОС
+.DS_Store
+Thumbs.db
+

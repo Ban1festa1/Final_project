@@ -1,0 +1,67 @@
+.features {
+  padding: 80px 0;
+  background: #fff;
+}
+
+.features__title {
+  font: 900 32px/1.2 "Ferry", sans-serif;
+  margin-bottom: 48px;
+}
+
+.features__carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.features__list {
+  display: flex;
+  gap: 32px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.features__list::-webkit-scrollbar {
+  display: none;
+}
+
+.features__card {
+  width: 400px;
+  height: 225px;
+  padding: 32px 24px;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 4px 4px 20px rgba(1, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.features__icon {
+  width: 64px;
+  height: 64px;
+}
+
+.features__text {
+  font: 400 18px/1.4 "Inter", sans-serif;
+  color: #000;
+}
+
+.features__arrow {
+  font-size: 32px;
+  line-height: 1;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #a8a8a8;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: color .2s, background .2s;
+}
+
+.features__arrow:hover {
+  color: #029491;
+  background: rgba(2, 148, 145, 0.06);
+}

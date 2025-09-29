@@ -1,0 +1,156 @@
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.header {
+  background: #fff;
+}
+
+.header__row {
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.header__brand {
+  display: flex;
+  align-items: center;
+}
+
+.header__logo {
+  width: 141px;
+  height: auto;
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.header__link {
+  font: 400 14px/1 Inter, system-ui, sans-serif;
+  color: #000;
+  text-decoration: none;
+}
+
+.header__link.active,
+.header__link:hover {
+  text-decoration: underline;
+}
+
+.header__right {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-top: 15px;
+}
+
+.header__auth {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header__register {
+  font: 400 14px/1 Inter, sans-serif;
+  color: #7b7b7b;
+  text-decoration: none;
+}
+
+.header__divider {
+  width: 1px;
+  height: 24px;
+  background: #dcdcdc;
+}
+
+.header__login {
+  padding: 8px 14px;
+  border-radius: 6px;
+  background: #7CE3E1;
+  color: #000000;
+  font: 500 14px/1 Inter, sans-serif;
+  text-decoration: none;
+}
+
+.header__login:hover {
+  filter: brightness(.95);
+}
+
+.header__limits {
+  width: 175px;
+  height: 63px;
+  padding: 10px 14px;
+  border-radius: 5px;
+  background: #f4f4f4;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .04);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.header__limits-top,
+.header__limits-bottom {
+  font: 400 12px/1.2 Inter, sans-serif;
+  color: #6b6b6b;
+}
+
+.header__limits-top {
+  margin-bottom: 6px;
+}
+
+.header__num {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.header__num--black {
+  color: #000;
+}
+
+.header__num--green {
+  color: #8AC540;
+}
+
+.header__profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header__usertext {
+  text-align: right;
+}
+
+.header__name {
+  font: 400 14px/1 Inter, sans-serif;
+  color: #000;
+}
+
+.header__logout {
+  margin-top: 2px;
+  font: 400 12px/1 Inter, sans-serif;
+  color: #6b6b6b;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.header__logout:hover {
+  text-decoration: underline;
+}
+
+.header__avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 0 2px #fff, 0 0 1px rgba(0, 0, 0, .2);
+}

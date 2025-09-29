@@ -1,0 +1,44 @@
+.footer {
+  background: #029491;
+}
+
+.footer__row {
+  height: 137px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer__brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #FFFFFF;
+}
+
+.footer__logo {
+  height: 141px;
+  width: 141px;
+}
+
+.footer__brand-text {
+  font: 700 20px/1 Inter, system-ui, sans-serif;
+  letter-spacing: 0.02em;
+}
+
+.footer__contacts {
+  color: #FFFFFF;
+  text-align: right;
+  font: 400 14px/1.2 Inter, system-ui, sans-serif;
+}
+
+.footer__copy {
+  margin-top: 8px;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+html,
+body {
+  margin: 0;
+}

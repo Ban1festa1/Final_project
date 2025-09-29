@@ -1,0 +1,12 @@
+:root {
+  --font-main: 'Inter', sans-serif;
+  --font-title: 'Ferry', sans-serif;
+
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+  --color-primary: #029491;
+
+  --color-orange: #FFB64F;
+  --color-teal: #7CE3E1;
+  --color-blue: #5970FF;
+}
